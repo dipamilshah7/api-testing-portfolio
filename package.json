@@ -1,0 +1,32 @@
+{
+  "name": "api-testing-portfolio",
+  "version": "1.0.0",
+  "description": "API test automation portfolio: REST and SOAP tests with Playwright and TypeScript, a bug report, and CI on GitHub Actions.",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "smoke": "playwright test --grep @smoke",
+    "regression": "playwright test --grep @regression",
+    "edge": "playwright test --grep @edge",
+    "rest": "playwright test --project=restful-booker",
+    "soap": "playwright test --project=soap",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "api-testing",
+    "playwright",
+    "typescript",
+    "rest",
+    "soap",
+    "qa"
+  ],
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "dotenv": "^18.0.10",
+    "fast-xml-parser": "^5.12.1",
+    "typescript": "^7.0.2"
+  }
+}
